@@ -1,0 +1,13 @@
+unit,r1,r2,r3
+u01,A,A,A
+u02,A,A,
+u03,B,B,
+u04,C,C,
+u05,A,B,
+u06,B,,B
+u07,C,,C
+u08,A,,C
+u09,,B,B
+u10,,C,C
+u11,,A,B
+u12,B,,
