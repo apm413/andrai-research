@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "Оценка пропусков товара (OOS) и ценников на фото полок ритейла"
+message: "If you use this reproducible note or dataset, please cite it as below."
+authors:
+  - name: "AndrAI"
+    email: "info@andrai.ru"
+    website: "https://andrai.ru/"
+date-released: "2026-12-31"
+url: "https://andrai.ru/shelf-out-of-stock-detection-qa.html"
+keywords:
+  - "Компьютерное зрение"
+  - "AI evaluation"
+  - "data annotation"
+  - "AndrAI"
