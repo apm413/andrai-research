@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "Альфа Криппендорфа: 0,6250 при пропусках разметки"
+message: "If you use this reproducible note or dataset, please cite it as below."
+authors:
+  - name: "AndrAI"
+    email: "info@andrai.ru"
+    website: "https://andrai.ru/"
+date-released: "2026-12-31"
+url: "https://andrai.ru/krippendorff-alpha.html"
+keywords:
+  - "Разметка"
+  - "AI evaluation"
+  - "data annotation"
+  - "AndrAI"
