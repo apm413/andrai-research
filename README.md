@@ -45,8 +45,9 @@
 | 35 | **Приёмка tool-calling ИИ-агентов по журналу действий** | Методический разбор | Оценка ИИ | [Код и данные](research/tool-calling-benchmark/) · [Статья](research/tool-calling-benchmark/ARTICLE.md) | [andrai.ru](https://andrai.ru/tool-calling-benchmark.html) |
 | 36 | **Шаблон и конструктор ТЗ на разметку данных** | Микро-инструмент | Подготовка данных | [Код и данные](research/tz-data-labeling-template/) · [Статья](research/tz-data-labeling-template/ARTICLE.md) | [andrai.ru](https://andrai.ru/tz-data-labeling-template.html) |
 | 37 | **Временной IoU для разметки действий и событий на видео** | Методический разбор | Компьютерное зрение | [Код и данные](research/video-action-temporal-iou/) · [Статья](research/video-action-temporal-iou/ARTICLE.md) | [andrai.ru](https://andrai.ru/video-action-temporal-iou.html) |
-| 38 | **Галлюцинации VLM при чтении графиков и таблиц в PDF** | Методический разбор | Компьютерное зрение | [Код и данные](research/vlm-chart-ocr-hallucinations/) · [Статья](research/vlm-chart-ocr-hallucinations/ARTICLE.md) | [andrai.ru](https://andrai.ru/vlm-chart-ocr-hallucinations.html) |
-| 39 | **Конвертер и валидатор YOLO в COCO JSON** | Микро-инструмент | Компьютерное зрение | [Код и данные](research/yolo-coco-validator/) · [Статья](research/yolo-coco-validator/ARTICLE.md) | [andrai.ru](https://andrai.ru/yolo-coco-validator.html) |
+| 38 | **Метрики HOTA и IDF1 против MOTA при приёмке видеотреков** | Методический разбор | Компьютерное зрение | — · — | [andrai.ru](https://andrai.ru/video-tracking-hota-idf1-audit.html) |
+| 39 | **Галлюцинации VLM при чтении графиков и таблиц в PDF** | Методический разбор | Компьютерное зрение | [Код и данные](research/vlm-chart-ocr-hallucinations/) · [Статья](research/vlm-chart-ocr-hallucinations/ARTICLE.md) | [andrai.ru](https://andrai.ru/vlm-chart-ocr-hallucinations.html) |
+| 40 | **Конвертер и валидатор YOLO в COCO JSON** | Микро-инструмент | Компьютерное зрение | [Код и данные](research/yolo-coco-validator/) · [Статья](research/yolo-coco-validator/ARTICLE.md) | [andrai.ru](https://andrai.ru/yolo-coco-validator.html) |
 
 ## Ключевые разделы AndrAI
 
