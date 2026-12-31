@@ -1,0 +1,4 @@
+tracker,gt_frames,tp,fp,fn,idsw,idtp
+A_stable_id,100,88,2,12,0,88
+B_switch_mid,100,96,2,4,2,50
+C_frag_heavy,100,92,4,8,4,38
