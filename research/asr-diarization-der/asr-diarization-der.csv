@@ -1,0 +1,11 @@
+segment_id,ref_speaker,hyp_speaker,ref_duration_s,fa_s,miss_s,confusion_s,ref_words,word_edits,speaker_swapped
+seg-01,operator,operator,14.0,0.0,0.0,0.0,11,1,0
+seg-02,client,operator,10.0,2.0,0.0,10.0,8,0,1
+seg-03,operator,operator,12.0,0.0,2.5,0.0,10,1,0
+seg-04,client,operator,8.0,0.0,0.0,8.0,7,0,1
+seg-05,operator,operator,15.0,1.5,0.0,0.0,12,1,0
+seg-06,client,client,9.0,0.0,3.0,0.0,7,1,0
+seg-07,operator,operator,13.0,0.0,0.0,0.0,10,0,0
+seg-08,client,client,11.0,0.0,3.5,0.0,9,1,0
+seg-09,operator,operator,16.0,2.5,0.0,0.0,13,0,0
+seg-10,client,client,12.0,0.0,0.0,0.0,9,1,0
