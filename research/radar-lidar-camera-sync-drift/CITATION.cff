@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "Как рассинхрон камеры и LiDAR на 100 мс портит 3D-проекции"
+message: "If you use this reproducible note or dataset, please cite it as below."
+authors:
+  - name: "AndrAI"
+    email: "info@andrai.ru"
+    website: "https://andrai.ru/"
+date-released: "2026-12-31"
+url: "https://andrai.ru/radar-lidar-camera-sync-drift.html"
+keywords:
+  - "Компьютерное зрение"
+  - "AI evaluation"
+  - "data annotation"
+  - "AndrAI"
