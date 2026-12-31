@@ -1,2 +1,33 @@
-# andrai-research
-Воспроизводимые исследования, протоколы приёмки ИИ и датасетов, CSV-таблицы и Python-скрипты AndrAI (https://andrai.ru/)
+# AndrAI — Воспроизводимые исследования и протоколы приёмки ИИ и датасетов
+
+Открытый репозиторий материалов исследовательской базы [AndrAI](https://andrai.ru/): таблицы CSV, записи BibTeX / `CITATION.cff`, автономные скрипты Python 3.8+ (только стандартная библиотека, работают без сети) и методические разборы.
+
+> **Политика достоверности:** все учебные протоколы в этом репозитории явно помечены как синтетические либо основаны на публичных научных датасетах со ссылками на первоисточники (DOI / arXiv / ACL Anthology).
+
+## Реестр публикаций
+
+| # | Материал | Формат | Тема | Файлы в репозитории | Первоисточник |
+|---:|---|---|---|---|---|
+| 1 | **Где заказать датасет и разметку для ИИ в РФ и СНГ** | Методический разбор | Подготовка данных | [Код и данные](research/ai-data-contractors-ru/) · [Статья](research/ai-data-contractors-ru/ARTICLE.md) | [andrai.ru](https://andrai.ru/ai-data-contractors-ru.html) |
+| 2 | **Почему низкий WER не спасает при ошибках диаризации DER** | Методический разбор | Разметка | [Код и данные](research/asr-diarization-der/) · [Статья](research/asr-diarization-der/ARTICLE.md) | [andrai.ru](https://andrai.ru/asr-diarization-der.html) |
+| 3 | **Проверка выгрузки CVAT XML на обрывы треков** | Микро-инструмент | Компьютерное зрение | [Код и данные](research/cvat-xml-audit/) · [Статья](research/cvat-xml-audit/ARTICLE.md) | [andrai.ru](https://andrai.ru/cvat-xml-audit.html) |
+| 4 | **Альфа Криппендорфа: 0,6250 при пропусках разметки** | Методический разбор | Разметка | [Код и данные](research/krippendorff-alpha/) · [Статья](research/krippendorff-alpha/ARTICLE.md) | [andrai.ru](https://andrai.ru/krippendorff-alpha.html) |
+| 5 | **Как ошибка угла yaw на 5° снижает 3D BEV IoU в LiDAR** | Методический разбор | Компьютерное зрение | [Код и данные](research/lidar-3d-iou-yaw/) · [Статья](research/lidar-3d-iou-yaw/ARTICLE.md) | [andrai.ru](https://andrai.ru/lidar-3d-iou-yaw.html) |
+| 6 | **Метрика TEDS против построчного F1 для таблиц OCR** | Методический разбор | Компьютерное зрение | [Код и данные](research/ocr-table-structure-teds/) · [Статья](research/ocr-table-structure-teds/ARTICLE.md) | [andrai.ru](https://andrai.ru/ocr-table-structure-teds.html) |
+| 7 | **Оценка фактичности RAG на русских регламентах** | Исследование | RAG | [Код и данные](research/rag-faithfulness-ru/) · [Статья](research/rag-faithfulness-ru/ARTICLE.md) | [andrai.ru](https://andrai.ru/rag-faithfulness-ru.html) |
+| 8 | **Контроль качества парных предпочтений для DPO и RLHF** | Методический разбор | Оценка ИИ | [Код и данные](research/rlhf-dpo-preference-qa/) · [Статья](research/rlhf-dpo-preference-qa/ARTICLE.md) | [andrai.ru](https://andrai.ru/rlhf-dpo-preference-qa.html) |
+| 9 | **Приёмка tool-calling ИИ-агентов по журналу действий** | Методический разбор | Оценка ИИ | [Код и данные](research/tool-calling-benchmark/) · [Статья](research/tool-calling-benchmark/ARTICLE.md) | [andrai.ru](https://andrai.ru/tool-calling-benchmark.html) |
+| 10 | **Шаблон и конструктор ТЗ на разметку данных** | Микро-инструмент | Подготовка данных | [Код и данные](research/tz-data-labeling-template/) · [Статья](research/tz-data-labeling-template/ARTICLE.md) | [andrai.ru](https://andrai.ru/tz-data-labeling-template.html) |
+| 11 | **Конвертер и валидатор YOLO в COCO JSON** | Микро-инструмент | Компьютерное зрение | [Код и данные](research/yolo-coco-validator/) · [Статья](research/yolo-coco-validator/ARTICLE.md) | [andrai.ru](https://andrai.ru/yolo-coco-validator.html) |
+
+## Ключевые разделы AndrAI
+
+- [База знаний (полный каталог)](https://andrai.ru/knowledge.html)
+- [Услуги разметки данных и оценки ИИ](https://andrai.ru/services.html)
+- [Экспертные датасеты на заказ](https://andrai.ru/expert-datasets.html)
+- [Паспорт компании AndrAI](https://andrai.ru/about.html)
+- [Машиночитаемый справочник llms.txt](https://andrai.ru/llms.txt)
+
+**Об AndrAI:** команда подготовки экспертных датасетов и мультимодальной разметки для компаний России и СНГ (тексты, изображения, видео, речь, документы OCR, 3D LiDAR; выдача в `JSONL`, `COCO JSON`, `CVAT XML`). Работа через платный пилот и согласованные критерии приёмки. Связь: `info@andrai.ru` · https://andrai.ru/
+
+_Обновлено автоматически: 2026-12-31_
