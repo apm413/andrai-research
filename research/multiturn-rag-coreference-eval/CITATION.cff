@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "Оценка многошагового RAG с местоимениями и контекстом диалога"
+message: "If you use this reproducible note or dataset, please cite it as below."
+authors:
+  - name: "AndrAI"
+    email: "info@andrai.ru"
+    website: "https://andrai.ru/"
+date-released: "2026-12-31"
+url: "https://andrai.ru/multiturn-rag-coreference-eval.html"
+keywords:
+  - "RAG"
+  - "AI evaluation"
+  - "data annotation"
+  - "AndrAI"
