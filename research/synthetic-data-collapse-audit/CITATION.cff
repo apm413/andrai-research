@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "Как проверять синтетические датасеты на утечку и повторы"
+message: "If you use this reproducible note or dataset, please cite it as below."
+authors:
+  - name: "AndrAI"
+    email: "info@andrai.ru"
+    website: "https://andrai.ru/"
+date-released: "2026-12-31"
+url: "https://andrai.ru/synthetic-data-collapse-audit.html"
+keywords:
+  - "Подготовка данных"
+  - "AI evaluation"
+  - "data annotation"
+  - "AndrAI"
