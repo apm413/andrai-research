@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "Приёмка аудиоразметки при перебиваниях и разном SNR"
+message: "If you use this reproducible note or dataset, please cite it as below."
+authors:
+  - name: "AndrAI"
+    email: "info@andrai.ru"
+    website: "https://andrai.ru/"
+date-released: "2026-12-31"
+url: "https://andrai.ru/audio-overlap-snr-acceptance.html"
+keywords:
+  - "Разметка"
+  - "AI evaluation"
+  - "data annotation"
+  - "AndrAI"
