@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "Конвертер и валидатор YOLO в COCO JSON"
+message: "If you use this reproducible note or dataset, please cite it as below."
+authors:
+  - name: "AndrAI"
+    email: "info@andrai.ru"
+    website: "https://andrai.ru/"
+date-released: "2026-12-31"
+url: "https://andrai.ru/yolo-coco-validator.html"
+keywords:
+  - "Компьютерное зрение"
+  - "AI evaluation"
+  - "data annotation"
+  - "AndrAI"
