@@ -1,0 +1,11 @@
+table_id,ref_cells,hyp_cells,matched_text_cells,ref_tree_nodes,hyp_tree_nodes,tree_edit_dist,span_shift_error,row_sum_consistent
+tbl-01,16,16,16,25,25,0,0,1
+tbl-02,16,16,15,25,23,10,1,0
+tbl-03,16,16,16,25,25,0,0,1
+tbl-04,16,16,14,24,25,12,1,0
+tbl-05,16,16,15,25,24,9,1,0
+tbl-06,16,16,16,25,25,0,0,1
+tbl-07,16,16,14,23,25,14,1,0
+tbl-08,16,16,15,25,22,11,1,0
+tbl-09,16,16,16,25,25,0,0,1
+tbl-10,16,16,11,22,25,16,1,0
