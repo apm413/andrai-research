@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "Метрика OKS для разметки ключевых точек и поз на производстве"
+message: "If you use this reproducible note or dataset, please cite it as below."
+authors:
+  - name: "AndrAI"
+    email: "info@andrai.ru"
+    website: "https://andrai.ru/"
+date-released: "2026-12-31"
+url: "https://andrai.ru/keypoint-pose-oks-tolerance.html"
+keywords:
+  - "Компьютерное зрение"
+  - "AI evaluation"
+  - "data annotation"
+  - "AndrAI"
