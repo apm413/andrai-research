@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "Сбор и разметка речевых датасетов в России: согласия дикторов, 152-ФЗ и акустический контроль"
+message: "If you use this reproducible note or dataset, please cite it as below."
+authors:
+  - name: "AndrAI"
+    email: "info@andrai.ru"
+    website: "https://andrai.ru/"
+date-released: "2027-01-01"
+url: "https://andrai.ru/audio-speech-dataset-collection-consent-152fz.html"
+keywords:
+  - "Разметка"
+  - "AI evaluation"
+  - "data annotation"
+  - "AndrAI"
