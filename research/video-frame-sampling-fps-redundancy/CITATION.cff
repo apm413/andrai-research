@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "Выбор шага выборки кадров (FPS) из видео без дублей в train/val"
+message: "If you use this reproducible note or dataset, please cite it as below."
+authors:
+  - name: "AndrAI"
+    email: "info@andrai.ru"
+    website: "https://andrai.ru/"
+date-released: "2027-01-01"
+url: "https://andrai.ru/video-frame-sampling-fps-redundancy.html"
+keywords:
+  - "Подготовка данных"
+  - "AI evaluation"
+  - "data annotation"
+  - "AndrAI"
