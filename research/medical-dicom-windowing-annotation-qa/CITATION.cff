@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "Как настройки окна яркости (DICOM windowing) меняют маски на КТ-снимках"
+message: "If you use this reproducible note or dataset, please cite it as below."
+authors:
+  - name: "AndrAI"
+    email: "info@andrai.ru"
+    website: "https://andrai.ru/"
+date-released: "2027-01-01"
+url: "https://andrai.ru/medical-dicom-windowing-annotation-qa.html"
+keywords:
+  - "Компьютерное зрение"
+  - "AI evaluation"
+  - "data annotation"
+  - "AndrAI"
