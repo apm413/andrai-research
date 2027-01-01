@@ -1,0 +1,5 @@
+theme: jekyll-theme-cayman
+lang: ru-RU
+title: "AndrAI Research"
+description: "Воспроизводимые исследования, эталонные CSV-таблицы, Python-скрипты и протоколы приёмки ИИ и датасетов (andrai.ru)"
+show_downloads: false
