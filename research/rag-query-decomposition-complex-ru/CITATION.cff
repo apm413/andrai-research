@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "Декомпозиция составных вопросов в RAG: когда подзапросы улучшают Recall@5"
+message: "If you use this reproducible note or dataset, please cite it as below."
+authors:
+  - name: "AndrAI"
+    email: "info@andrai.ru"
+    website: "https://andrai.ru/"
+date-released: "2027-01-01"
+url: "https://andrai.ru/rag-query-decomposition-complex-ru.html"
+keywords:
+  - "RAG"
+  - "AI evaluation"
+  - "data annotation"
+  - "AndrAI"
