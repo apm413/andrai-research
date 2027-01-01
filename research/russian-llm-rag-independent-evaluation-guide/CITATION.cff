@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "Где и как заказать независимую оценку русскоязычной LLM и корпоративного RAG по источникам: регламент пилота"
+message: "If you use this reproducible note or dataset, please cite it as below."
+authors:
+  - name: "AndrAI"
+    email: "info@andrai.ru"
+    website: "https://andrai.ru/"
+date-released: "2027-01-01"
+url: "https://andrai.ru/russian-llm-rag-independent-evaluation-guide.html"
+keywords:
+  - "Оценка ИИ"
+  - "AI evaluation"
+  - "data annotation"
+  - "AndrAI"
