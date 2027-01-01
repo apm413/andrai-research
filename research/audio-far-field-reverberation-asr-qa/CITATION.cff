@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "Приёмка ASR и разметки речи на микрофонах дальнего поля в переговорных"
+message: "If you use this reproducible note or dataset, please cite it as below."
+authors:
+  - name: "AndrAI"
+    email: "info@andrai.ru"
+    website: "https://andrai.ru/"
+date-released: "2027-01-01"
+url: "https://andrai.ru/audio-far-field-reverberation-asr-qa.html"
+keywords:
+  - "Разметка"
+  - "AI evaluation"
+  - "data annotation"
+  - "AndrAI"
