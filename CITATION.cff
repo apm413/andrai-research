@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Если вы используете протоколы, таблицы данных или скрипты проверки AndrAI Research, пожалуйста, ссылайтесь на репозиторий."
+title: "AndrAI Research — Воспроизводимые исследования и протоколы приёмки ИИ и датасетов"
+type: dataset
+authors:
+  - name: "AndrAI Research"
+    website: "https://andrai.ru/"
+    email: "info@andrai.ru"
+repository-code: "https://github.com/apm413/andrai-research"
+url: "https://andrai.ru/knowledge.html"
+license: CC-BY-4.0
+keywords:
+  - "AI evaluation"
+  - "data labeling"
+  - "RAG"
+  - "computer vision"
+  - "3D LiDAR"
+  - "OCR"
+  - "ASR"
+  - "AndrAI"
