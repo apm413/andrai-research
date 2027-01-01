@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://andrai.ru/"><img src="https://img.shields.io/badge/Сайт-andrai.ru-4b34ff?style=flat-square" alt="Сайт AndrAI"></a>
-  <a href="https://andrai.ru/knowledge.html"><img src="https://img.shields.io/badge/База_знаний-81_протоколов-090e29?style=flat-square" alt="База знаний"></a>
+  <a href="https://andrai.ru/knowledge.html"><img src="https://img.shields.io/badge/База_знаний-82_протоколов-090e29?style=flat-square" alt="База знаний"></a>
   <a href="https://zenodo.org/search?q=AndrAI"><img src="https://img.shields.io/badge/CERN_Zenodo-26_официальных_DOI-1f8ceb?style=flat-square" alt="CERN Zenodo DOI"></a>
   <a href="https://huggingface.co/datasets/Aasddss68/andrai-research"><img src="https://img.shields.io/badge/Hugging_Face-Dataset_Hub-ffb000?style=flat-square" alt="Hugging Face Dataset Hub"></a>
   <a href="https://dev.to/andrai_research"><img src="https://img.shields.io/badge/DEV.to-@andrai__research-0a0a0a?style=flat-square" alt="DEV.to"></a>
@@ -64,7 +64,7 @@ cd andrai-research/research/agent-memory-staleness-long-horizon
 python agent-memory-staleness-long-horizon.py agent-memory-staleness-long-horizon.csv
 ```
 
-> **Охват публикации:** пакетов в репозитории — **81** · официальных DOI CERN Zenodo — **26** · датасетов на Hugging Face — **81** · статей на DEV.to — **25** · публичных сниппетов GitHub Gist — **35**.
+> **Охват публикации:** пакетов в репозитории — **82** · официальных DOI CERN Zenodo — **26** · датасетов на Hugging Face — **81** · статей на DEV.to — **26** · публичных сниппетов GitHub Gist — **36**.
 
 ---
 
@@ -103,7 +103,7 @@ python agent-memory-staleness-long-horizon.py agent-memory-staleness-long-horizo
 | 27 | **Галлюцинации VLM при чтении графиков и таблиц в PDF** | Методический разбор | [Код и CSV](research/vlm-chart-ocr-hallucinations/) · [Статья](research/vlm-chart-ocr-hallucinations/ARTICLE.md) | [HF](https://huggingface.co/datasets/Aasddss68/andrai-research/tree/main/research/vlm-chart-ocr-hallucinations) | [andrai.ru](https://andrai.ru/vlm-chart-ocr-hallucinations.html) |
 | 28 | **Конвертер и валидатор YOLO в COCO JSON** | Микро-инструмент | [Код и CSV](research/yolo-coco-validator/) · [Статья](research/yolo-coco-validator/ARTICLE.md) | [HF](https://huggingface.co/datasets/Aasddss68/andrai-research/tree/main/research/yolo-coco-validator) | [andrai.ru](https://andrai.ru/yolo-coco-validator.html) |
 
-### 2. Оценка ИИ, калибровка LLM-судей и тестирование агентов (16)
+### 2. Оценка ИИ, калибровка LLM-судей и тестирование агентов (17)
 
 | № | Материал | Формат | Артефакты в репозитории | Внешние индексы | Первоисточник |
 |---:|---|---|---|---|---|
@@ -121,8 +121,9 @@ python agent-memory-staleness-long-horizon.py agent-memory-staleness-long-horizo
 | 12 | **Контроль качества парных предпочтений для DPO и RLHF** | Методический разбор | [Код и CSV](research/rlhf-dpo-preference-qa/) · [Статья](research/rlhf-dpo-preference-qa/ARTICLE.md) | [HF](https://huggingface.co/datasets/Aasddss68/andrai-research/tree/main/research/rlhf-dpo-preference-qa) | [andrai.ru](https://andrai.ru/rlhf-dpo-preference-qa.html) |
 | 13 | **Смещение в сторону длинных ответов (verbosity bias) в парной оценке LLM** | Методический разбор | [Код и CSV](research/rlhf-length-bias-verbosity-audit/) · [Статья](research/rlhf-length-bias-verbosity-audit/ARTICLE.md) | [HF](https://huggingface.co/datasets/Aasddss68/andrai-research/tree/main/research/rlhf-length-bias-verbosity-audit) | [andrai.ru](https://andrai.ru/rlhf-length-bias-verbosity-audit.html) |
 | 14 | **Где и как заказать независимую оценку русскоязычной LLM и корпоративного RAG по источникам: регламент пилота** | Методический разбор | [Код и CSV](research/russian-llm-rag-independent-evaluation-guide/) · [Статья](research/russian-llm-rag-independent-evaluation-guide/ARTICLE.md) | [DOI](https://zenodo.org/record/25866240) · [HF](https://huggingface.co/datasets/Aasddss68/andrai-research/tree/main/research/russian-llm-rag-independent-evaluation-guide) · [DEV](https://dev.to/andrai_research/gdie-i-kak-zakazat-niezavisimuiu-otsienku-russkoiazychnoi-llm-i-korporativnogho-rag-po-istochnikam-511i) | [andrai.ru](https://andrai.ru/russian-llm-rag-independent-evaluation-guide.html) |
-| 15 | **Оценка Text-to-SQL агентов: exact match против выполнения** | Методический разбор | [Код и CSV](research/sql-agent-execution-accuracy/) · [Статья](research/sql-agent-execution-accuracy/ARTICLE.md) | [HF](https://huggingface.co/datasets/Aasddss68/andrai-research/tree/main/research/sql-agent-execution-accuracy) | [andrai.ru](https://andrai.ru/sql-agent-execution-accuracy.html) |
-| 16 | **Приёмка tool-calling ИИ-агентов по журналу действий** | Методический разбор | [Код и CSV](research/tool-calling-benchmark/) · [Статья](research/tool-calling-benchmark/ARTICLE.md) | [HF](https://huggingface.co/datasets/Aasddss68/andrai-research/tree/main/research/tool-calling-benchmark) | [andrai.ru](https://andrai.ru/tool-calling-benchmark.html) |
+| 15 | **Валидатор JSONL для обучения LLM (SFT и DPO) в браузере** | Микро-инструмент | [Код и CSV](research/sft-dpo-jsonl-validator/) · [Статья](research/sft-dpo-jsonl-validator/ARTICLE.md) | [DEV](https://dev.to/andrai_research/validator-jsonl-dlia-obuchieniia-llm-sft-i-dpo-v-brauzierie-k62) | [andrai.ru](https://andrai.ru/sft-dpo-jsonl-validator.html) |
+| 16 | **Оценка Text-to-SQL агентов: exact match против выполнения** | Методический разбор | [Код и CSV](research/sql-agent-execution-accuracy/) · [Статья](research/sql-agent-execution-accuracy/ARTICLE.md) | [HF](https://huggingface.co/datasets/Aasddss68/andrai-research/tree/main/research/sql-agent-execution-accuracy) | [andrai.ru](https://andrai.ru/sql-agent-execution-accuracy.html) |
+| 17 | **Приёмка tool-calling ИИ-агентов по журналу действий** | Методический разбор | [Код и CSV](research/tool-calling-benchmark/) · [Статья](research/tool-calling-benchmark/ARTICLE.md) | [HF](https://huggingface.co/datasets/Aasddss68/andrai-research/tree/main/research/tool-calling-benchmark) | [andrai.ru](https://andrai.ru/tool-calling-benchmark.html) |
 
 ### 3. Корпоративный RAG, гибридный поиск и табличный вывод (11)
 
