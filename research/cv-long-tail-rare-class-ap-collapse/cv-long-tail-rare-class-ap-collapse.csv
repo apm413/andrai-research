@@ -1,0 +1,10 @@
+class_id,bucket,train_instances,val_instances,uniform_ce_ap,oversample_rfs_ap,stratified_balanced_ap,uniform_ce_fn,oversample_rfs_fn,stratified_balanced_fn
+scratch,head,1000,100,91.0,88.0,90.0,6,9,7
+stain,head,1000,100,89.0,86.0,88.0,8,11,9
+dent,head,1000,100,87.0,84.0,86.0,10,13,11
+burr,medium,100,30,68.0,73.0,79.0,9,7,5
+chip,medium,100,30,64.0,70.0,76.0,10,8,6
+corrosion,medium,100,30,61.0,66.0,74.0,11,9,6
+hairline_crack,tail,10,10,18.0,39.0,71.0,8,6,2
+delamination,tail,10,10,12.0,34.0,68.0,9,6,2
+short_burn,tail,10,10,15.0,36.0,70.0,8,6,2
