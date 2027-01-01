@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "Детекция смешения кириллических и латинских омоглифов в реквизитах OCR"
+message: "If you use this reproducible note or dataset, please cite it as below."
+authors:
+  - name: "AndrAI"
+    email: "info@andrai.ru"
+    website: "https://andrai.ru/"
+date-released: "2027-01-01"
+url: "https://andrai.ru/ocr-cyrillic-latin-homoglyph-spoofing.html"
+keywords:
+  - "Подготовка данных"
+  - "AI evaluation"
+  - "data annotation"
+  - "AndrAI"
