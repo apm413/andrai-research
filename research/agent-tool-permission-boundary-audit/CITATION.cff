@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "Проверка границ полномочий (RBAC) и опасных действий ИИ-агентов"
+message: "If you use this reproducible note or dataset, please cite it as below."
+authors:
+  - name: "AndrAI"
+    email: "info@andrai.ru"
+    website: "https://andrai.ru/"
+date-released: "2027-01-01"
+url: "https://andrai.ru/agent-tool-permission-boundary-audit.html"
+keywords:
+  - "Оценка ИИ"
+  - "AI evaluation"
+  - "data annotation"
+  - "AndrAI"
