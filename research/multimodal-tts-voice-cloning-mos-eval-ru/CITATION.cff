@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "Оценка качества синтеза речи (TTS) на русском: MOS, ударения омографов и числительные"
+message: "If you use this reproducible note or dataset, please cite it as below."
+authors:
+  - name: "AndrAI"
+    email: "info@andrai.ru"
+    website: "https://andrai.ru/"
+date-released: "2027-01-02"
+url: "https://andrai.ru/multimodal-tts-voice-cloning-mos-eval-ru.html"
+keywords:
+  - "Речь"
+  - "AI evaluation"
+  - "data annotation"
+  - "AndrAI"
