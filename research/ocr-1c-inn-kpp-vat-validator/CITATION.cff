@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "Локальный валидатор реквизитов (ИНН, КПП, ОГРН) и НДС первички 1С в браузере"
+message: "If you use this reproducible note or dataset, please cite it as below."
+authors:
+  - name: "AndrAI"
+    email: "info@andrai.ru"
+    website: "https://andrai.ru/"
+date-released: "2027-01-02"
+url: "https://andrai.ru/ocr-1c-inn-kpp-vat-validator.html"
+keywords:
+  - "Подготовка данных"
+  - "AI evaluation"
+  - "data annotation"
+  - "AndrAI"
