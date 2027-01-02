@@ -216,6 +216,8 @@ python agent-memory-staleness-long-horizon.py agent-memory-staleness-long-horizo
 - [Паспорт компании AndrAI](https://andrai.ru/about.html)
 - [Машиночитаемый справочник llms.txt](https://andrai.ru/llms.txt)
 - [Hugging Face Hub — коллекция датасетов](https://huggingface.co/datasets/Aasddss68/andrai-research)
+- [AndrAI RuBench v1.0 — датасет с Dataset Viewer](https://huggingface.co/datasets/Aasddss68/andrai-rubench-v1)
+- [AndrAI RuBench v1.0 — GitHub Release v1.0.0](https://github.com/apm413/andrai-research/releases/tag/v1.0.0)
 - [DEV.to — статьи с каноническими ссылками](https://dev.to/andrai_research)
 
 **Об AndrAI:** команда подготовки экспертных датасетов и мультимодальной разметки для компаний России и СНГ (тексты, изображения, видео, речь, документы OCR, 3D LiDAR; выдача в `JSONL`, `COCO JSON`, `CVAT XML`). Работа через платный пилот и согласованные критерии приёмки. Связь: `info@andrai.ru` · https://andrai.ru/
