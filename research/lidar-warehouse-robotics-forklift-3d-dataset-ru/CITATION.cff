@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "3D-разметка облаков точек LiDAR для складских роботов и погрузчиков: паллеты, стеллажи и слепые зоны"
+message: "If you use this reproducible note or dataset, please cite it as below."
+authors:
+  - name: "AndrAI"
+    email: "info@andrai.ru"
+    website: "https://andrai.ru/"
+date-released: "2027-01-02"
+url: "https://andrai.ru/lidar-warehouse-robotics-forklift-3d-dataset-ru.html"
+keywords:
+  - "Компьютерное зрение"
+  - "AI evaluation"
+  - "data annotation"
+  - "AndrAI"
