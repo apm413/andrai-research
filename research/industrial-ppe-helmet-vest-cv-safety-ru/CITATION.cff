@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "Датасет контроля СИЗ (каски, жилеты, опасные зоны) для промышленного CV"
+message: "If you use this reproducible note or dataset, please cite it as below."
+authors:
+  - name: "AndrAI"
+    email: "info@andrai.ru"
+    website: "https://andrai.ru/"
+date-released: "2027-01-02"
+url: "https://andrai.ru/industrial-ppe-helmet-vest-cv-safety-ru.html"
+keywords:
+  - "Компьютерное зрение"
+  - "AI evaluation"
+  - "data annotation"
+  - "AndrAI"
