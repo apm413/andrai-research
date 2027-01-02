@@ -10,8 +10,8 @@
 
 <p align="center">
   <a href="https://andrai.ru/"><img src="https://img.shields.io/badge/Сайт-andrai.ru-4b34ff?style=flat-square" alt="Сайт AndrAI"></a>
-  <a href="https://andrai.ru/knowledge.html"><img src="https://img.shields.io/badge/База_знаний-97_протоколов-090e29?style=flat-square" alt="База знаний"></a>
-  <a href="https://zenodo.org/search?q=AndrAI"><img src="https://img.shields.io/badge/CERN_Zenodo-42_официальных_DOI-1f8ceb?style=flat-square" alt="CERN Zenodo DOI"></a>
+  <a href="https://andrai.ru/knowledge.html"><img src="https://img.shields.io/badge/База_знаний-98_протоколов-090e29?style=flat-square" alt="База знаний"></a>
+  <a href="https://zenodo.org/search?q=AndrAI"><img src="https://img.shields.io/badge/CERN_Zenodo-43_официальных_DOI-1f8ceb?style=flat-square" alt="CERN Zenodo DOI"></a>
   <a href="https://huggingface.co/datasets/Aasddss68/andrai-research"><img src="https://img.shields.io/badge/Hugging_Face-Dataset_Hub-ffb000?style=flat-square" alt="Hugging Face Dataset Hub"></a>
   <a href="https://dev.to/andrai_research"><img src="https://img.shields.io/badge/DEV.to-@andrai__research-0a0a0a?style=flat-square" alt="DEV.to"></a>
   <a href="https://apm413.github.io/andrai-research/"><img src="https://img.shields.io/badge/GitHub_Pages-HTML_Витрина-2ea44f?style=flat-square" alt="GitHub Pages"></a>
@@ -64,7 +64,7 @@ cd andrai-research/research/agent-memory-staleness-long-horizon
 python agent-memory-staleness-long-horizon.py agent-memory-staleness-long-horizon.csv
 ```
 
-> **Охват публикации:** пакетов в репозитории — **97** · официальных DOI CERN Zenodo — **42** · датасетов на Hugging Face — **97** · статей на DEV.to — **29** · публичных сниппетов GitHub Gist — **51**.
+> **Охват публикации:** пакетов в репозитории — **98** · официальных DOI CERN Zenodo — **43** · датасетов на Hugging Face — **98** · статей на DEV.to — **29** · публичных сниппетов GitHub Gist — **52**.
 
 ---
 
@@ -191,11 +191,12 @@ python agent-memory-staleness-long-horizon.py agent-memory-staleness-long-horizo
 | 10 | **Альфа Криппендорфа: 0,6250 при пропусках разметки** | Методический разбор | [Код и CSV](research/krippendorff-alpha/) · [Статья](research/krippendorff-alpha/ARTICLE.md) | [HF](https://huggingface.co/datasets/Aasddss68/andrai-research/tree/main/research/krippendorff-alpha) | [andrai.ru](https://andrai.ru/krippendorff-alpha.html) |
 | 11 | **Вложенные сущности в разметке русских договоров для NER** | Методический разбор | [Код и CSV](research/russian-legal-ner-nested-spans/) · [Статья](research/russian-legal-ner-nested-spans/ARTICLE.md) | [HF](https://huggingface.co/datasets/Aasddss68/andrai-research/tree/main/research/russian-legal-ner-nested-spans) | [andrai.ru](https://andrai.ru/russian-legal-ner-nested-spans.html) |
 
-### 6. Дополнительные материалы (1)
+### 6. Дополнительные материалы (2)
 
 | № | Материал | Формат | Артефакты в репозитории | Внешние индексы | Первоисточник |
 |---:|---|---|---|---|---|
-| 1 | **Оценка качества синтеза речи (TTS) на русском: MOS, ударения омографов и числительные** | Методический разбор | [Код и CSV](research/multimodal-tts-voice-cloning-mos-eval-ru/) · [Статья](research/multimodal-tts-voice-cloning-mos-eval-ru/ARTICLE.md) | [DOI](https://zenodo.org/record/25900709) · [HF](https://huggingface.co/datasets/Aasddss68/andrai-research/tree/main/research/multimodal-tts-voice-cloning-mos-eval-ru) | [andrai.ru](https://andrai.ru/multimodal-tts-voice-cloning-mos-eval-ru.html) |
+| 1 | **Локальный калькулятор WER, CER и ошибок в терминах (E-WER) для русского ASR в браузере** | Микро-инструмент | [Код и CSV](research/asr-wer-cer-russian-calculator/) · [Статья](research/asr-wer-cer-russian-calculator/ARTICLE.md) | [DOI](https://zenodo.org/record/25903310) · [HF](https://huggingface.co/datasets/Aasddss68/andrai-research/tree/main/research/asr-wer-cer-russian-calculator) | [andrai.ru](https://andrai.ru/asr-wer-cer-russian-calculator.html) |
+| 2 | **Оценка качества синтеза речи (TTS) на русском: MOS, ударения омографов и числительные** | Методический разбор | [Код и CSV](research/multimodal-tts-voice-cloning-mos-eval-ru/) · [Статья](research/multimodal-tts-voice-cloning-mos-eval-ru/ARTICLE.md) | [DOI](https://zenodo.org/record/25900709) · [HF](https://huggingface.co/datasets/Aasddss68/andrai-research/tree/main/research/multimodal-tts-voice-cloning-mos-eval-ru) | [andrai.ru](https://andrai.ru/multimodal-tts-voice-cloning-mos-eval-ru.html) |
 
 ---
 
